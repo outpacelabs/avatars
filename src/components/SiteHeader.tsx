@@ -284,7 +284,7 @@ export function SiteHeader() {
 								// Page-turn gesture: back toward home, forward elsewhere.
 								if (!active) turnSound(item.href === "/" ? "back" : "forward");
 							}}
-							className={navLink(active)}
+							className={`${navLink(active)} ${item.href === "/figma-plugin" ? "hidden sm:inline" : ""}`}
 						>
 							{item.label}
 						</Link>
